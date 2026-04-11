@@ -1,0 +1,27 @@
+{
+  "name": "akr-gifts",
+  "version": "1.0.0",
+  "description": "",
+  "main": "dist/index.js",
+  "scripts": {
+    "start": "npx tsx src/index.ts",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "@types/big-integer": "^0.0.30",
+    "@types/node": "^25.6.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "private": true,
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "big-integer": "^1.6.52",
+    "dotenv": "^17.4.1",
+    "input": "^1.0.1",
+    "telegram": "^2.26.22"
+  }
+}
