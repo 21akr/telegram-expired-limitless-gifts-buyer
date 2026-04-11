@@ -1,1 +1,1 @@
-buy telegram limitless gifts that are expiried due to end of the holidays
+buy telegram limitless gifts that are expiried due to the end of the holidays
